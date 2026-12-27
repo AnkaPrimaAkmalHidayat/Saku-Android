@@ -1,0 +1,10 @@
+<resources>
+    <style name="Saku" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#FAF9F6</item>
+        <item name="android:colorAccent">#5C45C6</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <string name="widget_description">Buka Saku, tulis catatan, atau buat daftar centang.</string>
+</resources>
